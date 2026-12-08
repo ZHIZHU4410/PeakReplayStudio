@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.peakstudio
+*.peakstudio.partial
+*.peakstudio.camera.json
+*.log
+*.mp4

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <PeakRoot Condition="'$(PeakRoot)' == ''">$(MSBuildThisFileDirectory)..\..\</PeakRoot>
+    <ManagedDir>$(PeakRoot)PEAK_Data\Managed\</ManagedDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(ManagedDir)Assembly-CSharp.dll;$(ManagedDir)UnityEngine.dll;$(ManagedDir)UnityEngine.*.dll;$(ManagedDir)Unity.InputSystem.dll;$(ManagedDir)PhotonUnityNetworking.dll;$(ManagedDir)PhotonRealtime.dll;$(ManagedDir)Photon3Unity3D.dll;$(ManagedDir)Zorro.Core.Runtime.dll;$(ManagedDir)Unity.RenderPipelines.Universal.Runtime.dll;$(ManagedDir)Unity.RenderPipelines.Core.Runtime.dll;$(ManagedDir)Newtonsoft.Json.dll;$(PeakRoot)BepInEx\core\BepInEx.dll;$(PeakRoot)BepInEx\core\0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>
