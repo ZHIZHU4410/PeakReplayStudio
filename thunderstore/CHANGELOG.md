@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Automatic recording is off by default for new profiles. Press End to start and stop a recording manually.
+- 新配置默认关闭自动录制。按 End 开始录制，再按一次停止并保存。
+
 ## 1.0.3
 
 - Free-camera flight and altitude controls work independently of right-button aiming. Wheel speed adjustment remains available while aiming.

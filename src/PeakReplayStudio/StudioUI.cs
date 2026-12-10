@@ -304,7 +304,8 @@ namespace PeakReplayStudio
             if (GUILayout.Button("刷新", GUILayout.Width(58), GUILayout.Height(28))) RefreshLibrary();
             if (GUILayout.Button("关闭", GUILayout.Width(58), GUILayout.Height(28))) libraryVisible = false;
             GUILayout.EndHorizontal();
-            GUILayout.Label(recordKey.Value + " 手动录制 · 原版岛屿默认自动录制", dim);
+            string recordingStatus = autoRecord.Value ? "原版岛屿自动录制已开启" : "自动录制已关闭";
+            GUILayout.Label(recordKey.Value + " 手动录制 · " + recordingStatus, dim);
             if (recordings.Length == 0) GUILayout.Label("还没有录像。进入关卡后录制一段，再回到这里。", dim);
             scroll = GUILayout.BeginScrollView(scroll);
             foreach (string path in recordings)

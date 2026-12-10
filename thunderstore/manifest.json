@@ -1,6 +1,6 @@
 {
   "name": "PeakReplayStudio",
-  "version_number": "1.0.3",
+  "version_number": "1.0.4",
   "website_url": "",
   "description": "Record PEAK sessions as interactive 3D replays. Scrub the timeline, fly a free camera, animate camera keyframes, and export silent MP4 clips.",
   "dependencies": [

@@ -17,7 +17,7 @@ using Zorro.Core;
 
 namespace PeakReplayStudio
 {
-    [BepInPlugin(Id, "PEAK Replay Studio", "1.0.3")]
+    [BepInPlugin(Id, "PEAK Replay Studio", "1.0.4")]
     [DefaultExecutionOrder(30000)]
     public sealed partial class Plugin : BaseUnityPlugin
     {
@@ -67,7 +67,7 @@ namespace PeakReplayStudio
             folder = Path.Combine(Paths.BepInExRootPath, "PeakReplayStudio", "Recordings");
             string versionFile = Path.Combine(Paths.GameRootPath, "version.txt");
             build = File.Exists(versionFile) ? File.ReadAllText(versionFile).Trim() : Application.version;
-            autoRecord = Config.Bind("Recording", "AutoRecord", true, "Automatically record on stock maps after the character spawns.");
+            autoRecord = Config.Bind("Recording", "AutoRecord", false, "Automatically record on stock maps after the character spawns.");
             sampleRate = Config.Bind("Recording", "SamplesPerSecond", 15, new ConfigDescription("Pose samples per second.", new AcceptableValueRange<int>(5, 30)));
             recordKey = Config.Bind("Controls", "Record", new KeyboardShortcut(KeyCode.End));
             panelKey = Config.Bind("Controls", "ReplayLibrary", new KeyboardShortcut(KeyCode.Home));

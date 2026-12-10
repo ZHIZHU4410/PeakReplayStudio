@@ -13,7 +13,7 @@ Record a climb as a local 3D replay and revisit it from a new camera angle. Made
 
 | Control | Action / 用途 |
 | --- | --- |
-| **End** | Start or save recording. Recording starts automatically on stock island maps by default. / 开始或保存录像，原版岛屿默认自动开录。 |
+| **End** | Start a recording manually. Press again to stop and save. / 手动开录，再按一次停止并保存。 |
 | **Home** | Open the replay library at the title screen. / 在主菜单打开回放库。 |
 | **Space**, **← / →** | Play or pause, or seek by one second. Drag the timeline to jump farther. / 播放、暂停或跳转一秒，也可拖动时间轴。 |
 | **C** | Switch between the recorded view and free camera. / 切换原始视角和自由镜头。 |
@@ -24,6 +24,7 @@ Record a climb as a local 3D replay and revisit it from a new camera angle. Made
 
 ## Recordings and export / 录像与导出
 
+- Recording is manual by default. To opt in to automatic recording on stock islands, set `AutoRecord = true` in the `[Recording]` section of `BepInEx/config/local.peak.replaystudio.cfg`. For an existing profile, set `AutoRecord = false` to switch to manual recording. / 默认手动录制。如需原版岛屿自动开录，可将上述配置中的 `AutoRecord` 设为 `true`。从旧版升级时，想使用手动录制的玩家可将该项设为 `false`。
 - Recordings and camera plans are saved under `BepInEx/PeakReplayStudio/Recordings/` within the active profile. Replays load offline and use the same PEAK build and original map assets. / 录像和镜头方案保存在当前模组配置的上述目录，离线观看时需要相同游戏版本和本机原版地图资源。
 - Optional MP4 export uses FFmpeg for silent 30 FPS video at the game window resolution. Set the `FFmpeg` value in the `[Export]` section of `BepInEx/config/local.peak.replaystudio.cfg` if the executable is outside PATH. Videos go to `BepInEx/PeakReplayStudio/Exports/`. / 导出为无声 30 FPS MP4。若 FFmpeg 未加入 PATH，请在模组配置中填写可执行文件路径。
 - Replay data covers observed character poses, nearby items, camera motion, daylight, and map sections. Voice, game audio, and full weather, effects, or physics reconstruction are outside the current capture scope. / 当前记录角色姿态、附近物品、镜头、昼夜和地图区段，未采集语音和原始音效，部分动态环境与物理效果可能与原局不同。
